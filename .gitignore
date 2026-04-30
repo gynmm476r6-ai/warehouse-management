@@ -1,0 +1,23 @@
+# Backend
+**/build/
+**/target/
+**/.gradle/
+**/.idea/
+**/*.iml
+**/*.log
+**/application.properties
+
+# Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.env
+**/*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
